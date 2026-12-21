@@ -4,7 +4,9 @@
 2027 정미년(丁未年) 세운과의 천간·지지 합(合)·충(沖)·형(刑)·파(破)·해(害)를 분석해
 **연애·재회 판정**과 **신년운세** 두 트랙의 990원 리포트를 만듭니다.
 
-- **라이브 배포 (2026-12-21)**: https://byguide0111-droid.github.io/saju-2027/ — 전담 GitHub `byguide0111-droid/saju-2027` (public, `main` 브랜치 root, GitHub Pages). 공개 리포에는 `index.html`·`assets/`·공개용 README·`.nojekyll`만 올라가 있고 `tests/`·`tools/`는 제외했습니다. 배포용 스테이징은 `scratch/saju-2027-deploy/`.
+- **라이브 배포 (2026-12-21)**: https://byguide0111-droid.github.io/saju-2027/ — 전담 GitHub `byguide0111-droid/saju-2027` (public, `main` 브랜치 root, GitHub Pages). 공개 리포에는 `index.html`·`assets/`·`robots.txt`·`sitemap.xml`·공개용 README·`.nojekyll`만 올라가 있고 `tests/`·`tools/`는 제외했습니다. 배포용 스테이징은 `scratch/saju-2027-deploy/`.
+- **SEO·공유 자산 (2026-12-21)**: `index.html`에 검색 의도 메타태그(`2027 연애운·재회운·신년운세`, `무료 만세력`, `정미년 사주`)·canonical·Open Graph·Twitter Card·JSON-LD(`WebApplication` + `FAQPage` 9문항)·Google Search Console 소유확인 메타태그를 넣었고, `assets/img/og-image.png`(1200×630)·`assets/img/favicon.svg`·`robots.txt`·`sitemap.xml`을 추가했습니다.
+- **숏폼 영상 (2026-12-21)**: `tools/render_shorts.py`로 15초 1080×1920 MP4 2편(연애·재회 / 신년운세)과 썸네일을 `downloads/saju-2027-shorts/`에 렌더링했습니다(외부 SNS 미업로드).
 - **마케팅 초안**: `projects/saju-2027/marketing/launch_copy.md` (숏폼 4편·커뮤니티 3편·네이버 SEO 3편, 외부 게시 금지).
 - 순수 정적 파일(HTML/CSS/JS)이라 그대로 올리면 동작합니다.
 - 로컬 실행: `python3 -m http.server 8000` → `http://localhost:8000/` (또는 아무 정적 서버)
@@ -14,8 +16,10 @@
 
 ```
 projects/saju-2027/
-├── index.html                     # 앱 셸 (입력 화면 · 결과 컨테이너 · 모달 · 토스트)
+├── index.html                     # 앱 셸 (입력 화면 · 결과 컨테이너 · 모달 · 토스트) + SEO/OG/JSON-LD
+├── robots.txt · sitemap.xml        # 검색엔진 크롤링·색인용
 ├── assets/
+│   ├── img/og-image.png            # 1200×630 공유 썸네일 (OG/Twitter) + favicon.svg
 │   ├── css/app.css                # 에디토리얼 부티크 테마 (버건디 크림 / 먹 한지 크림)
 │   └── js/
 │       ├── vendor/manseryeok.bundle.js   # manseryeok v2.0.0 (MIT) 브라우저 번들 (79.7KB)
@@ -28,6 +32,7 @@ projects/saju-2027/
 │   ├── reference.json             # 외부 대조용 기준값 (일반 날짜 10건, 절기 경계, 음양력, KASI 2027 24절기)
 │   └── run-tests.mjs              # 단위 테스트 (Node 18+)
 ├── tools/build-vendor.py          # npm manseryeok dist → 단일 브라우저 번들 생성 스크립트
+├── tools/render_shorts.py         # 15초 숏폼 2편 렌더러 (TTS + BGM + 실제 화면 합성)
 └── README.md
 ```
 
