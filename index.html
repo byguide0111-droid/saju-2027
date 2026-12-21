@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2027 연애·재회 · 신년운세 만세력 | 990원 운세 리포트</title>
+  <meta name="description" content="실제 24절기 만세력으로 계산하는 2027 정미년(丁未年) 연애·재회 판정과 신년운세. 생년월일시로 사주 명식·세운 합충·월별 골든타임을 바로 확인하세요.">
+  <meta name="theme-color" content="#3A0D17">
+  <meta property="og:title" content="2027 연애·재회 · 신년운세 만세력">
+  <meta property="og:description" content="실제 24절기 만세력 기반 2027 정미년 세운 리포트 — 990원">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-track="love">
+  <div class="app" id="app">
+    <header class="topbar">
+      <div class="brand" aria-label="2027 만세력">
+        <span class="brand-seal" aria-hidden="true">未</span>
+        <span class="brand-text"><b>2027 만세력</b><em>SAJU · SEOUN</em></span>
+      </div>
+      <div class="track-switch" role="tablist" aria-label="트랙 전환">
+        <button type="button" role="tab" data-track-btn="love" aria-selected="true" class="active">💘 연애·재회</button>
+        <button type="button" role="tab" data-track-btn="fortune" aria-selected="false">🌅 신년운세</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ 입력 화면 ============ -->
+      <section id="screen-input">
+        <div class="hero" id="hero-copy">
+          <div class="hero-watermark t-love" aria-hidden="true">緣</div>
+          <div class="hero-watermark t-fortune" aria-hidden="true">運</div>
+          <div class="eyebrow"><span class="rule"></span>2027 丁未年 · 歲運 리포트<span class="rule"></span></div>
+
+          <h1 class="hero-title t-love">2027년, 그 사람과<br>우리는 이어질까?</h1>
+          <h1 class="hero-title t-fortune">2027 정미년,<br>내 운의 방향을 읽다</h1>
+
+          <p class="hero-lead t-love">실제 24절기 만세력으로 사주 60갑자를 계산해,<br>2027 정미년 세운과 내 원국의 합(合)·충(沖)을 풀어냅니다.</p>
+          <p class="hero-lead t-fortune">실제 24절기 만세력으로 사주 60갑자를 계산해,<br>2027 정미년 세운이 재물·일·건강에 어디로 흐르는지 풀어냅니다.</p>
+
+          <div class="trust-row">
+            <span>24절기 절입시각</span>
+            <span>60갑자 만세력</span>
+            <span>서버 무저장</span>
+          </div>
+        </div>
+
+        <form class="card form-card" id="birth-form" novalidate autocomplete="off">
+          <div class="field">
+            <div class="field-head">
+              <label for="f-year">생년월일</label>
+              <div class="seg seg-cal" role="group" aria-label="양력 음력 선택">
+                <button type="button" data-cal="solar" class="active">양력</button>
+                <button type="button" data-cal="lunar">음력</button>
+              </div>
+            </div>
+            <div class="date-row">
+              <div class="select-wrap"><select id="f-year" aria-label="출생 연도"></select></div>
+              <div class="select-wrap"><select id="f-month" aria-label="출생 월"></select></div>
+              <div class="select-wrap"><select id="f-day" aria-label="출생 일"></select></div>
+            </div>
+            <label class="check-leap" id="leap-wrap" hidden>
+              <input type="checkbox" id="f-leap"><span>음력 <b>윤달(閏달)</b>에 태어났습니다</span>
+            </label>
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label for="f-hour">태어난 시간</label>
+              <span class="hint">모르면 ‘시간 모름’으로 두세요</span>
+            </div>
+            <div class="select-wrap full"><select id="f-hour" aria-label="태어난 시간"></select></div>
+          </div>
+
+          <div class="field">
+            <div class="field-head"><label>성별</label></div>
+            <div class="seg seg-gender seg-block" role="group" aria-label="성별 선택">
+              <button type="button" data-gender="female" class="active">여성</button>
+              <button type="button" data-gender="male">남성</button>
+            </div>
+          </div>
+
+          <div class="field love-only" id="field-status">
+            <div class="field-head">
+              <label>현재 상태</label>
+              <span class="hint">가장 가까운 하나를 골라 주세요</span>
+            </div>
+            <div class="chips" id="chips-status" role="group" aria-label="현재 연애 상태">
+              <button type="button" data-status="crush">💌 짝사랑</button>
+              <button type="button" data-status="sseom">💭 썸</button>
+              <button type="button" data-status="dating">🤍 연애중</button>
+              <button type="button" data-status="reunion">💔 재회희망</button>
+            </div>
+          </div>
+
+          <div class="field love-only" id="field-partner">
+            <div class="field-head">
+              <label>상대 성향 <em>선택</em></label>
+              <span class="hint">모르면 그대로 두세요</span>
+            </div>
+            <div class="chips chips-sm" id="chips-partner" role="group" aria-label="상대 성향">
+              <button type="button" data-partner="unknown" class="active">아직 잘 모름</button>
+              <button type="button" data-partner="cool">무심·표현 적음</button>
+              <button type="button" data-partner="warm">다정·표현 많음</button>
+              <button type="button" data-partner="leading">주도권 잡는 편</button>
+              <button type="button" data-partner="pride">자존심 강함</button>
+            </div>
+          </div>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn-primary" id="btn-submit">2027 연애·재회 판정 보기</button>
+          <p class="privacy-note"><span aria-hidden="true">🔒</span> 입력한 정보는 이 브라우저 안에서만 계산되고, 어디에도 저장·전송되지 않습니다.</p>
+        </form>
+
+        <section class="how" aria-label="이용 방법">
+          <h2 class="how-title">리포트는 이렇게 만들어집니다</h2>
+          <ol class="how-list">
+            <li><span class="how-no">01</span><div><b>만세력 명식 계산</b><p>생년월일시를 24절기 절입시각 기준 사주 8글자(연·월·일·시주)로 바꿉니다.</p></div></li>
+            <li><span class="how-no">02</span><div><b>2027 정미년 세운 대조</b><p>세운 丁未와 내 원국의 천간·지지 합(合)·충(沖)·형(刑)·해(害)를 판정합니다.</p></div></li>
+            <li><span class="how-no">03</span><div><b>월별 타이밍 리포트</b><p>1~12월 월운을 점수화해 골든타임과 조심할 달을 짚어 드립니다.</p></div></li>
+          </ol>
+        </section>
+      </section>
+
+      <!-- ============ 결과 화면 ============ -->
+      <section id="screen-result" hidden></section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-disclaimer">본 리포트는 사주 명리(24절기 절입시각 기반 만세력)를 바탕으로 한 <b>오락·참고용</b> 콘텐츠입니다. 사람이나 관계의 결과를 단정하거나 보장하지 않으며, 중요한 결정의 책임은 본인에게 있습니다.</p>
+      <p class="footer-privacy">모든 계산은 이용자의 브라우저에서 이루어지며 입력값은 서버에 저장되지 않습니다. 결제·환불 문의는 리틀리 결제 페이지 기준을 따릅니다.</p>
+      <p class="footer-copy">© 2027 만세력 · saju-2027</p>
+    </footer>
+  </div>
+
+  <!-- 하단 고정 결제 유도 -->
+  <div class="sticky-cta" id="sticky-cta" hidden>
+    <div class="sticky-info">
+      <span class="sticky-price">₩990</span>
+      <span class="sticky-text" id="sticky-text">전체 리포트 열기</span>
+    </div>
+    <button type="button" class="sticky-btn" id="sticky-btn">990원으로 열기</button>
+  </div>
+
+  <!-- 잠금 해제 모달 -->
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <button type="button" class="sheet-close" id="modal-close" aria-label="닫기">✕</button>
+      <div class="sheet-eyebrow" id="modal-track">2027 연애·재회 리포트</div>
+      <h3 id="modal-title">990원으로 전체 리포트 열기</h3>
+      <p class="sheet-desc">한 번 결제하면 이 리포트 전체가 이 기기에서 바로 열립니다.</p>
+      <ul class="modal-list" id="modal-list"></ul>
+      <button type="button" class="btn-primary" id="btn-littly">리틀리로 990원 결제하기</button>
+      <p class="sheet-note" id="littly-note">결제 완료 후 받은 해제 코드를 아래에 입력하면 이 기기에서 바로 열립니다.</p>
+      <div class="code-row">
+        <input id="code-input" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="해제 코드 입력" maxlength="12" aria-label="해제 코드">
+        <button type="button" class="btn-soft" id="btn-code">열기</button>
+      </div>
+      <p class="code-msg" id="code-msg" role="status"></p>
+      <p class="demo-hint">데모 체험용 해제 코드 · <b>DEMO990</b></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/vendor/manseryeok.bundle.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/sharecard.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
