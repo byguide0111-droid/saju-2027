@@ -743,7 +743,7 @@
     $('#code-input').value = '';
     $('#code-msg').textContent = '';
     $('#code-msg').className = 'code-msg';
-    $('#littly-note').textContent = '결제 완료 후 받은 해제 코드를 아래에 입력하면 이 기기에서 바로 열립니다.';
+    $('#littly-note').textContent = '결제 완료 후 알림톡/이메일로 받은 해제 코드를 아래에 입력하세요.';
     setTimeout(function () { $('#code-input').focus(); }, 60);
   }
   function closeModal() {
@@ -755,7 +755,7 @@
     if (!state.report) return;
     var value = ($('#code-input').value || '').trim().toUpperCase();
     var msg = $('#code-msg');
-    if (value === C.DEMO_CODE) {
+    if (value === C.UNLOCK_CODE) {
       var track = state.report.input.track;
       state.unlocked[track] = true;
       applyUnlocked(true);
@@ -808,9 +808,8 @@
     $('#btn-code').addEventListener('click', tryUnlock);
     $('#code-input').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); tryUnlock(); } });
     $('#btn-littly').addEventListener('click', function () {
-      var note = $('#littly-note');
-      note.innerHTML = '<b>지금은 데모 모드입니다.</b> 리틀리 결제 페이지 링크는 오픈 준비 중이며, 아래 체험용 해제 코드 <b>DEMO990</b>을 입력하면 결제 없이 전체 리포트를 열어 보실 수 있어요.';
-      $('#code-input').focus();
+      $('#littly-note').textContent = '리틀리 결제 페이지가 새 탭에서 열립니다. 결제를 마치면 알림톡/이메일로 해제 코드가 발송됩니다.';
+      window.open(C.PAYMENT_URL, '_blank', 'noopener,noreferrer');
     });
   }
 

@@ -15,7 +15,8 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (E) {
   'use strict';
 
-  var DEMO_CODE = 'DEMO990';
+  var UNLOCK_CODE = 'JUNGMI2027';
+  var PAYMENT_URL = 'https://litt.ly/byguide0111_official/sale/RZzIO4H';
   var PRICE = '990원';
   var YEAR = 2027;
 
@@ -1554,13 +1555,15 @@
     }
     copy.share = buildShareCopy(report, copy);
     copy.price = PRICE;
-    copy.demoCode = DEMO_CODE;
+    copy.unlockCode = UNLOCK_CODE;
+    copy.paymentUrl = PAYMENT_URL;
     report.copy = copy;
     return report;
   }
 
   return {
-    DEMO_CODE: DEMO_CODE,
+    UNLOCK_CODE: UNLOCK_CODE,
+    PAYMENT_URL: PAYMENT_URL,
     PRICE: PRICE,
     LOVE_STATUS: LOVE_STATUS,
     PARTNER_TYPES: PARTNER_TYPES,
