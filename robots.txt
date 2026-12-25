@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://byguide0111-droid.github.io/saju-2027/sitemap.xml
+Sitemap: https://saju-2027-1os.pages.dev/sitemap.xml
